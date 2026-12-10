@@ -1,4 +1,4 @@
-const CACHE = 'creative-archive-v3';
+const CACHE = 'creative-archive-v4';
 const FILES = ['./','./index.html','./style.css','./app.js','./manifest.webmanifest','./icon.png'];
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
