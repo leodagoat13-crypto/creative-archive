@@ -3,3 +3,7 @@
 /* V0.2: system Futura and horizontal work gallery */
 .wordmark,h1,h2,nav button,button,label,.tile strong{font-family:Futura,"Century Gothic",Arial,sans-serif;font-weight:700;letter-spacing:-.025em}.wordmark{font-size:clamp(17px,4.7vw,38px)}
 .work-gallery{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;align-items:flex-start;overscroll-behavior-x:contain;margin-bottom:8px}.work-gallery img{flex:0 0 calc((100% - 8px)/2);width:calc((100% - 8px)/2);height:auto;object-fit:contain;margin:0;scroll-snap-align:start}.work-gallery img:only-child{flex-basis:100%;width:100%}
+
+/* v0.3: lowercase interface and edge-to-edge mobile feed */
+body,button,select,option,label,h1,h2,a,input,textarea{text-transform:lowercase}
+@media(max-width:799px){.grid{grid-template-columns:minmax(0,1fr);gap:28px;margin-inline:-12px}.tile img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain}.tile strong,.tile .meta{margin-inline:12px}.tile .placeholder{aspect-ratio:4/3}}
